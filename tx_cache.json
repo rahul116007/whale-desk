@@ -127790,5 +127790,943 @@
     "to_name": "TransparentUpgradeableProxy",
     "value": 0.0,
     "method": "transfer"
+  },
+  "0x3546d51cc8675e6808dd252b76a7056f9f7f5e0b5052912877760f9ec34462a2": {
+    "from": "0x2481da20ce7e1930b6d881b4d4dbc613a49ba51c",
+    "to": "0x04d698035a1b34e0cf3835aa2cfedbc6361b3f7a",
+    "to_name": "",
+    "value": 0.0,
+    "method": "0xcf99b718"
+  },
+  "0xfee283d844f1e10bf324bfbbc535ba32ffb46046336a7772b72c5d1423ef3cfa": {
+    "from": "0x2481da20ce7e1930b6d881b4d4dbc613a49ba51c",
+    "to": "0x04d698035a1b34e0cf3835aa2cfedbc6361b3f7a",
+    "to_name": "",
+    "value": 0.0,
+    "method": "0xcf99b718"
+  },
+  "0xbcef48f3ada05f9dcdaa299b6fa6f49822e2e6590aaa1848bcee5269aec4eb7d": {
+    "from": "0x2481da20ce7e1930b6d881b4d4dbc613a49ba51c",
+    "to": "0x04d698035a1b34e0cf3835aa2cfedbc6361b3f7a",
+    "to_name": "",
+    "value": 0.0,
+    "method": "0xcf99b718"
+  },
+  "0x3e78beb5c75046ad94953c083ac682c7cf1f3b81430871d2757522bab1f3c2fc": {
+    "from": "0x2481da20ce7e1930b6d881b4d4dbc613a49ba51c",
+    "to": "0x04d698035a1b34e0cf3835aa2cfedbc6361b3f7a",
+    "to_name": "",
+    "value": 0.0,
+    "method": "0xcf99b718"
+  },
+  "0xb8d04dc3cacf545a32c5d802f57c919402e437a1938178b8305167e1add7b9c2": {
+    "from": "0x2787bdee94188a69fc078239bb99863ac28811a7",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xbc09d5ae5dd40d0809cec23311c4e3e4011fc534d4f319f4bad27feb608cb8c7": {
+    "from": "0x91355870a334ffc33e84503327773259e3030366",
+    "to": "0x5d862ece0aeb25ec42395026bbf9aa8147e316a3",
+    "to_name": "DirtyPhisher",
+    "value": 0.0,
+    "method": "x000000001e3ae974"
+  },
+  "0xf911d8783f6d49d13c834164ab536e4a7bffafe4c46f425c3a70f67fb2fda91b": {
+    "from": "0x91355870a334ffc33e84503327773259e3030366",
+    "to": "0x5d862ece0aeb25ec42395026bbf9aa8147e316a3",
+    "to_name": "DirtyPhisher",
+    "value": 0.0,
+    "method": "x000000001e3ae974"
+  },
+  "0x4e34227da544d54c3cd551bfc6cb54c06488e2d0b7675711ad1c1b2c53aff821": {
+    "from": "0x91355870a334ffc33e84503327773259e3030366",
+    "to": "0x5d862ece0aeb25ec42395026bbf9aa8147e316a3",
+    "to_name": "DirtyPhisher",
+    "value": 0.0,
+    "method": "x000000001e3ae974"
+  },
+  "0x8fa68185ba72cd7a980450cdd11dc68fda8776c78614ff5ae3064853b5dead23": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xbef151df1edfad6909880e234edccc567e8893df81137516683a7959c9d50697": {
+    "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+    "to": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+    "to_name": "Aave",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x616c9a2544083b0814d7ce7cc362463360ffc36ef80a0c9b24802060263d72cd": {
+    "from": "0x7830c87c02e56aff27fa8ab1241711331fa86f43",
+    "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "to_name": "HotWallet",
+    "value": 0.0,
+    "method": "batchTransferMultipleERC20"
+  },
+  "0xd56ab66d5c4f4eeb8a736de94070c2d7629de885e15df0738e345411b1ed09da": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x8f9d625b50e640c80713a664da790deee5f97e436feb4aa7247af9229b36391d": {
+    "from": "0x7830c87c02e56aff27fa8ab1241711331fa86f43",
+    "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "to_name": "HotWallet",
+    "value": 0.0,
+    "method": "batchTransferMultipleERC20"
+  },
+  "0xbd8d6d5b2e3c786259aac120b99a3ec1940a739bc1eb4e607b866ba06ab7059e": {
+    "from": "0xde1c31ef18a36e44125c641063544ed5d44bfe78",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x2fbd6acac13ab9714650b22dd3e142e4c589562e358bc2a2166d048222c348f5": {
+    "from": "0x7830c87c02e56aff27fa8ab1241711331fa86f43",
+    "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "to_name": "HotWallet",
+    "value": 0.0,
+    "method": "batchTransferMultipleERC20"
+  },
+  "0x7973045eb050e8a9d192b385980fe9a1ed9d86ff0e7413df4598644c90c50bff": {
+    "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xd7c8f16de276a8d74c0c80a32423b0c22565c7a9a1078cce694b03d83e9e839a": {
+    "from": "0x260b364fe0d3d37e6fd3cda0fa50926a06c54cea",
+    "to": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+    "to_name": "Lighter",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x256608b00043946e1d9b5f6580dbea2a345627e849ee8797e84e02afbe1a88d6": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xf12e0122f4e44962fdc2f7a2e8bbfa63931e26d70f2b95f590c65cd61dbd7983": {
+    "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x44d855f5532fc6c41a964698d639e6fbaab625e76fa3c470fb5849f1d20f1cae": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xf6ebb77dd61612fab93293efffb5a0943a615005d9ef7a682658a3770d96b6b7": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+    "to_name": "Uniswap",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x9acba14479bef0acc274dcf78d8d01bdc01504b8149ccc86877bffc343c8530f": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x8f85f7e3d529f5e64e7cb259c831e8a4ff1ba115164542d0d125066c85a06186": {
+    "from": "0xe5b45396d745b0a08d5ff23be5dffcfd8e83c3a5",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xb2cd689d7ab29e3de18d407c114f0ddfe115687b9cc1a0e553b33f1e475d1ad0": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x1cd764c9bae5791f5ccf658f7a10da33e405bf82a92d8eb9e7f96567c99932f4": {
+    "from": "0x037741ef196087b26abfb173b64d05df23fadc72",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xe8eb867cb376108b7a85430e2f31c3f88b667397fd80aae408b7d15544a13e0a": {
+    "from": "0x7830c87c02e56aff27fa8ab1241711331fa86f43",
+    "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "to_name": "HotWallet",
+    "value": 0.0,
+    "method": "batchTransferMultipleERC20"
+  },
+  "0x3074eb4e02dc1251402b75efb74e39613afb4904a76231313160d46025fa0176": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xfce8b863a3c68535a3b90d84887870d6d80e1336df19115c566cafdab8eaf080": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x91df20fd96eb5179eb1588bd5b98c98359d157249fcf514375d7c75b0fec4312": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x4f2b33840227ddd0e28da8d4185d6fa07adfed87",
+    "to_name": "Based",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x9952e3c8844f58d1c39dbe1f58477d35d172d7fb4e89cff83756c01ceb824011": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa4147a5f96a7529a00c3999797fa0f79ce621f620b6a41dc565eb7d64276b83c": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xdd6a032fdbb11915189ddc6109cb5b5a1c7662bf1735d2073812de64ba19a95a": {
+    "from": "0xe5b45396d745b0a08d5ff23be5dffcfd8e83c3a5",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x23712b6e9f1d07edeb96c22024e273301d3fb9a770e1050930a7582a2951e46c": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xd6268d9d0b31037d5357dfb39e41f6ba1e024a5353bf0c9fc92f3c6e7d6ec136": {
+    "from": "0xc6fe7b7fbc7ef114284896a6631251cf54a8c304",
+    "to": "0x514910771af9ca656af840dff83e8264ecf986ca",
+    "to_name": "LinkToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x0c2be2f85d476fc1bc13c86490f8f83fc4745f3d3bd702b6603f0a94a4ec187c": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xb92f2eaee2ec26297fa1af8281f6637c00e621b40410aa3c27a4b31db2f297aa": {
+    "from": "0x3d5dc8d8ef62348e8e2e1abe4aa6d1153b48f232",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x68c6fb5d0ec82d06f08c856615035307945f8c6d9da1703126a31d3fdd4578bf": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x1949c7b9c9ba98f3ad87fe57101f1138a13298eb6e0fa44ec205e315afecddaa": {
+    "from": "0x7830c87c02e56aff27fa8ab1241711331fa86f43",
+    "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "to_name": "HotWallet",
+    "value": 0.0,
+    "method": "batchTransferMultipleERC20"
+  },
+  "0x69d254a1677e25a89c2e7cc73258e3f69c4942f11ae9ab63648af674acea07bc": {
+    "from": "0x037741ef196087b26abfb173b64d05df23fadc72",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x637e6e5898705850fbe5443db811ad937903eeef8c0262d5ebf164c0aa57a4b3": {
+    "from": "0x7830c87c02e56aff27fa8ab1241711331fa86f43",
+    "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "to_name": "HotWallet",
+    "value": 0.0,
+    "method": "batchTransferMultipleERC20"
+  },
+  "0x0023c32d7404cc93fddfd8f5e8b9b78db2d40c7811f3543169fa235779c302be": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x13b645c02a8a0ac13287fb04cb948746e80906d8ffd227d992c4608033c5bcbd": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "to_name": "USDC",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa89c7d49bcde94459bf0e23d483a2e294993079a2568d410a409426e7b7eeb9a": {
+    "from": "0x7830c87c02e56aff27fa8ab1241711331fa86f43",
+    "to": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "to_name": "HotWallet",
+    "value": 0.0,
+    "method": "batchTransferMultipleERC20"
+  },
+  "0x0b6cf4cfd78ab007607ad68a3f71b451eb1c9ea8e1e281252e4b893e08615c33": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x5ac03b4baedfd16f8d264717140204b9b3f1f52b53d90e355c4b13361aa075e8": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x0ece47f803090666caa3477a9b01e7df4c928a74ed355e828a3c5bbac218cc0f": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x8a379ac28f6b436a7974ec0bb2b087380f60429e07060854c5851f6b05857bfc": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xd973167ff42fc26fc9d2d0289405d9c8f291886811355258ab4ce2bfbcefa443": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x02c7f8fdaf4e0043b230f1448d77eb34ac4d7e51fdad1b28e584accb55dc8c50": {
+    "from": "0xde1c31ef18a36e44125c641063544ed5d44bfe78",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x0bff8ee75498cabdc3eab3d876f6bd98704c8e7cfc39fcfdf5d51bcebfad263a": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x7ee6585e78684bf88beacc141ab2f84ae1c37a18ef02e69813f712430e998e5b": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "to_name": "USDC",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x55086f77ebd4f30a326d49df0359f31fc4eeed5e935e9da5b4700d8083d4fbfb": {
+    "from": "0xc6fe7b7fbc7ef114284896a6631251cf54a8c304",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x4b88087ffbcf566b35d662ceddaa475688c49b9fdcc45442006b7f9d8769780e": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xf11dcbc833072ee2b842a666827c52fe8947d86679a6904910f378dd1c06baf6": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xf20514bb2cc49a86f4e03e51edc94ff2945c3f9e061a3c58dca7eee2ac913b0a": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+    "to_name": "Uniswap",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x6d21e8d50dece363e2c6c24aa06592b9a988820f31eeaa3c8016468c4114d665": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xe76f1435f09a6c92908e8b4e07f658fba5ddbfd65a1e1b653a3868b41cafc1fa": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x4e414549f2b19734043b5e04882e24a47a43271bffb7081738163a1c179c48da": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xc85805fcef3902d1f0a2934414fc5113832ce4ad49993825b91dc579fc79217a": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa1ad2e0b260cfb588b6d9939c94b87a395f19423149b9d0eb0b7340a128458cc": {
+    "from": "0xb772fd70ea293335e5095597083e7da79e22ada7",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xd40b78a6442db9a79e4278ed5d98f2e76a566989374a4b8e651af96587572320": {
+    "from": "0x46340b20830761efd32832a74d7169b29feb9758",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa81ef09802b57893790e87bfc51576bda8689b4856eb4cabe641d215ecbeda82": {
+    "from": "0xe5b45396d745b0a08d5ff23be5dffcfd8e83c3a5",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x493775bf03f3becbcb53ac3666b74f98e335e276d559e389ffc44fc04d272e15": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xde9220756f23d7614609b7885f08fd58d76b1cedcf450ef739e8f59d8d249b1a": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+    "to_name": "Lighter",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa590089484bcccf36cbdfa04364f03b39c4396dfeda0c3e329aac5098c91b76c": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x2f43bd17ddb1bdb4d13647b11d702d0da798972568aa082c03a181bc7debbb24": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x8b2778f7245d52922ade3de6c81f6a3f8fd4fe49de0a1d92ed69a4850b098d92": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xbb809d664bc0c1c7f1fc80459ac2c1555bedb9c71a610b2bab681b0aef82c847": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xc8f2253a90f5658940ab3d8028b97b3bcd4e158ee629fb09642eeab1209053fe": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xdb1ee794462a1760b6ffeb9cd839020bfd6db77e9ef3a41e42a443c096a696c9": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x62de8d6d360b4302b795adf4105b489f60d10fe071600b070ac255bdc0e9a02e": {
+    "from": "0xe5b45396d745b0a08d5ff23be5dffcfd8e83c3a5",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa7b9ae68b33c6747658333535d4223a9cb1e3d1d6091982bb6f987e90bb974a4": {
+    "from": "0x9f863d8f091e48234c8685e0628977ffc73053cf",
+    "to": "0xca11bde05977b3631167028862be2a173976ca11",
+    "to_name": "Multicall3",
+    "value": 2e-05,
+    "method": "aggregate3Value"
+  },
+  "0x26329d63b8c99ab7dfaa534effcc2ae4041540543b72a4080f045b5712af7179": {
+    "from": "0x037741ef196087b26abfb173b64d05df23fadc72",
+    "to": "0x514910771af9ca656af840dff83e8264ecf986ca",
+    "to_name": "LinkToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x4e64345258113c600f20b99c8bc9c5345559d35943ae0f997449b1bc28ef1952": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x72b846080ac2cbfbf940a0d3e06945920930cef59c2933dbb80fb88e6f04b33c": {
+    "from": "0x260b364fe0d3d37e6fd3cda0fa50926a06c54cea",
+    "to": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+    "to_name": "Lighter",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa922ec86562ad00f8ba9d4ed4d080dfd76b75798545ac869b099c0a11254a637": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x5883d8d3163a85824071c56869a082e54e7608be941b965da934e8bb0fb25b32": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x8e34040351770525e0200cd2ca3b64f4e0d7bc57c1e58fec9592a9def7cde343": {
+    "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+    "to": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+    "to_name": "Uniswap",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x7701943e37af5c047d434181e77fe18e6062f653e028b5ce8d12aedd2bd44746": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x09ab4de05fbe2703d38a826f2be41783b26b45ed771c401419855f80f85a888c": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x4ecd9a2b61293e3ee6767307721ce19d94b1c5e69dc044b426e871c2033532ca": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xbc9b177e32fbfb414925ec789f3acc794b8e67713131fe31c9359870c19c549e": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x72be66bdfac439be86abf5c72c05d6caf824a9f56d23206bc2764de2bf4cffea": {
+    "from": "0x46340b20830761efd32832a74d7169b29feb9758",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xdde4ffae3dffa3857cb8d4c7aa90a8f7b5c2992be04de07e1982d8607e67f005": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xf0e08e812831c8e4dd0f36fef13b5a87ff0253c9839daddc0debe6014d2f30cb": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xdb02668d9935465488ea1ca0e941677576afd810f177711338ef85bc3ba08a46": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x514910771af9ca656af840dff83e8264ecf986ca",
+    "to_name": "LinkToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xd22a55fc5a9562b4c31a702f3ef1f949a3153c2d40af10dbf132cc04c032837e": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x0d68534ed4e4fd844d0cbd242797e5d6fe477bce7f69d4920cd7171f2727230d": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+    "to_name": "Uniswap",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xfd6a6b77bf9d18454831bb0349d62822e57f8a907a985d56d42bf89172859966": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xfd5fa5c9e2e58260c82a917e572477213993c89c8ed8575d9e578747c5b27827": {
+    "from": "0x8d5f80cda00311dc796a47bb541b414f96fde58b",
+    "to": "0xe94c1d1987729ccc5ff1b9003880b9334f4ab8f1",
+    "to_name": "ClankerToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xf924211942782221b39ec8bd6527a34951545535ba95e06a1ed516b7958483aa": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xeed8651f51ce62bf48f8916d920fe8d4ba4292a69799b22d668cc6453508fc78": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xd91a4d8a9b09cf0150873097f227802f1ce67e9896b65a99c3fe89cfe585359e": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xc741d40307cb6d2e30c8ada78aa7e93fb0325a6b34229e68d82b29df3938e537": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x0ce8bca1611850f0146053e581362168d64606090afe4731b25dad590eef4a00": {
+    "from": "0x9f863d8f091e48234c8685e0628977ffc73053cf",
+    "to": "0xca11bde05977b3631167028862be2a173976ca11",
+    "to_name": "Multicall3",
+    "value": 5e-06,
+    "method": "aggregate3Value"
+  },
+  "0x83272648104357322949137b2ef6071d75fd4fdec1337356f16a2fb0d2e9fb33": {
+    "from": "0x9f863d8f091e48234c8685e0628977ffc73053cf",
+    "to": "0xca11bde05977b3631167028862be2a173976ca11",
+    "to_name": "Multicall3",
+    "value": 1e-05,
+    "method": "aggregate3Value"
+  },
+  "0xf255447e0eecb4713f22e30f3f878858827efecd274e0eb33f8b63962d755055": {
+    "from": "0x9f863d8f091e48234c8685e0628977ffc73053cf",
+    "to": "0xca11bde05977b3631167028862be2a173976ca11",
+    "to_name": "Multicall3",
+    "value": 5e-06,
+    "method": "aggregate3Value"
+  },
+  "0x7168ad2f8d0de7ccd72e6978cd822e982201cf7a17df51ce9fe8554006abe183": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x1ef48ed31686ca9b10ef8a6715d41b76c9e14053b585617b92603b442790c642": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x82591de30d2f6ab528d3abb55c5c93ab69b2faaab554b000df4b20901180a525": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x091fa588ceece818351c529c6822b3de97c0fdac73ca4e0648a8142508aa3c58": {
+    "from": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x0dd2ba2852f23f4cdb02132dd37f0cc506b9fe0dccd487adfe38e14c3132b4b7": {
+    "from": "0xe5b45396d745b0a08d5ff23be5dffcfd8e83c3a5",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x4cf9a5760ab9f01afb5c6c22f54f0249bd2bacfac0a1c54fb8298c5e9cbfd193": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x8aa1963b742ccd4c8a9a4d125c8eb246be7ecaddfaf667fba0e91aa8dac305e7": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x40b35ef532433b8020d3086e5c9ec4439ec191f1cb213d876f6d297505739b18": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x796b2a7f1d00eb7bc64b21bb494666adea5eb4893ab0a9e3259248703dc6a35f": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x514910771af9ca656af840dff83e8264ecf986ca",
+    "to_name": "LinkToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xf087330a11252c7b4c4f35beecf2fb115a7c4b36dfad7602f9720598d11bd0a9": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x7cf0d6541e3aec2f482acba62cca70f8025ed233e8b07123fdcb73f848b52e9f": {
+    "from": "0x260b364fe0d3d37e6fd3cda0fa50926a06c54cea",
+    "to": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+    "to_name": "Lighter",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x44c46e319702becd71b58729f799a3eef082482a4e80fbf59c8c3afc152b07eb": {
+    "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+    "to": "0x514910771af9ca656af840dff83e8264ecf986ca",
+    "to_name": "LinkToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa05f0f99d4a084baaa831e2a88f9a3a4e14ad4e94d40c32f4c4d33cfb12b088c": {
+    "from": "0x690c3eebf6ee237f00fc96f9766282f096c191cc",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x8f82aa4a1c050601be7acf19ace797927e062a513efacdc60ec02c2b6cc23adf": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+    "to_name": "Uniswap",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xe86bfe5f3449e83928fe07e98553cb79be9cce9763b4d2e449a26c9f147cf4a0": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x224908fbf0ebf5216c81e3a53f8778f1dfc3c7475e9c7822cc9962fae078c411": {
+    "from": "0x46340b20830761efd32832a74d7169b29feb9758",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xda93dbfc12b5b158ccc19bd85582c979d22be1621bda92f42be572d46762e3f2": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x045fb2184bfe56d8e692df0df106b3a78ebde1b231e9a2316794985a5bb4cdab": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa0b1555630d97c3ba58f1650d917f192d27681abc6203585df6a81e727f53d6d": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xa2b89f893c1d2aef07361d22fbd0f28e1857ace0aaa5450bffbfbec9882dcb60": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x68da345d788e51569181a777e9aa1d4ba2872359a174d6e68a753b65dc1a9b83": {
+    "from": "0x9f863d8f091e48234c8685e0628977ffc73053cf",
+    "to": "0xca11bde05977b3631167028862be2a173976ca11",
+    "to_name": "Multicall3",
+    "value": 1.5e-05,
+    "method": "aggregate3Value"
+  },
+  "0xfaebc5b4ccec1be642d0b66009c03b02a66bbdfe9692878c81895ad69c883718": {
+    "from": "0xf3e9fdd1ae54e5ad88ee540855f83cf3918f4385",
+    "to": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+    "to_name": "Uniswap",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x1e6669d14ab2eefa41bbbc9839bdccbb76e87cfe39689d6071468f8e8c1797c7": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x018338de25059505fda1d5b6e25d704e19efb0a29f3e6599ec8ce87151463da7": {
+    "from": "0x9f863d8f091e48234c8685e0628977ffc73053cf",
+    "to": "0xca11bde05977b3631167028862be2a173976ca11",
+    "to_name": "Multicall3",
+    "value": 1e-05,
+    "method": "aggregate3Value"
+  },
+  "0x0fd87dff5538bc0929e71362fb5c786949360fbd981e09f49c1fc77090e906e6": {
+    "from": "0x9f863d8f091e48234c8685e0628977ffc73053cf",
+    "to": "0xca11bde05977b3631167028862be2a173976ca11",
+    "to_name": "Multicall3",
+    "value": 5e-06,
+    "method": "aggregate3Value"
+  },
+  "0x2a9dba76090380147c56339482a84ee687e1943f8b9901937b8c20372bbae2ab": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x8dce8860db0372ffdc8de10b11355e71512834a948ecdb69c303f34fe58bf65f": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x6f3682ee3d0a31f1995bff09d64a888760959d46040dd559b2ec4db2b5548823": {
+    "from": "0x9f863d8f091e48234c8685e0628977ffc73053cf",
+    "to": "0xca11bde05977b3631167028862be2a173976ca11",
+    "to_name": "Multicall3",
+    "value": 5e-06,
+    "method": "aggregate3Value"
+  },
+  "0x37b50addc5f94c02a4972d4c92c9c3fb38b5ce204a0e292b681a834479d91104": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "to_name": "TetherToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x33acbf25e4dd0331bbddc1ea57bc7e0dfcbabc40219021101a914c2ed39c6132": {
+    "from": "0x260b364fe0d3d37e6fd3cda0fa50926a06c54cea",
+    "to": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+    "to_name": "Lighter",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x0655e0a3cc8cf47bb713107d0c8501a7d043565fd4af81232b3b7bbc920de40e": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x9e0b2374b9553291291502a95092c9265e4f3c828b995a2a03dd505744fec28a": {
+    "from": "0x037741ef196087b26abfb173b64d05df23fadc72",
+    "to": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+    "to_name": "Uniswap",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xf8c7be9191295a639f3af2b7f1d89edcdb50e14813b4acba68b0c75bd3c7e7d7": {
+    "from": "0xf584f8728b874a6a5c7a8d4d387c9aae9172d621",
+    "to": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+    "to_name": "Lighter",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x45dcb671592279257ee39e4e84741bbc1978dcc0e4cc906e1f3a24bfbe469c95": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0xfdcdaef23a117316c5484651cff13cbbe2adad1353d3adb2b0ca9fbe08752565": {
+    "from": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
+    "to": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "to_name": "TransparentUpgradeableProxy",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x4a70cf5a6d26f244371a9f4dd05b400cccfd1cb7e0eb62e2cdc03480ee5e0815": {
+    "from": "0xc6fe7b7fbc7ef114284896a6631251cf54a8c304",
+    "to": "0x514910771af9ca656af840dff83e8264ecf986ca",
+    "to_name": "LinkToken",
+    "value": 0.0,
+    "method": "transfer"
+  },
+  "0x99c30b55ffec4c77f54d7abf481f0a765651d75029caa10d459526da0c8ec12d": {
+    "from": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+    "to": "0xbe0ed4138121ecfc5c0e56b40517da27e6c5226b",
+    "to_name": "Aethir",
+    "value": 0.0,
+    "method": "transfer"
   }
 }
