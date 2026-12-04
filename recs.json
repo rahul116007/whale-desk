@@ -1,5 +1,76 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "BTC",
+   "id": "bitcoin",
+   "name": "Bitcoin",
+   "action": "SELL",
+   "category": "major",
+   "opened": 1796366900,
+   "entry": 51828,
+   "target": 49236.6,
+   "stop": 53901.12,
+   "score": -0.553,
+   "confidence": 77,
+   "factors": {
+    "whale": 0.0,
+    "smart": -0.589,
+    "news": 0.815,
+    "sentiment": -1,
+    "momentum": -0.984,
+    "liquidity": 0.0,
+    "lighter": -0.831,
+    "vaults": -0.633,
+    "cextop": -0.454,
+    "funding": 0.03
+   },
+   "reasons": [
+    "Hyperliquid top traders lean short: 2 long / 23 short, net $-361.17M",
+    "second opinion: Lighter top traders 4 long / 22 short; Hyperliquid vaults 1 long / 2 short; exchange top traders 45% long (-2.3 pts vs their 2-week norm) [3 agree, 0 disagree with the Hyperliquid read]",
+    "coverage is running hot: 100 stories, 0 Reddit posts in 48h",
+    "crowd vote only 56% bullish",
+    "trend is down (-16.2% 7d, -33.5% 30d)"
+   ],
+   "last": 51828,
+   "return": 0.0,
+   "peak": 0.0,
+   "trough": 0.0
+  },
+  {
+   "symbol": "ETH",
+   "id": "ethereum",
+   "name": "Ethereum",
+   "action": "SELL",
+   "category": "major",
+   "opened": 1796366900,
+   "entry": 1554.11,
+   "target": 1476.4044999999999,
+   "stop": 1616.2744,
+   "score": -0.344,
+   "confidence": 48,
+   "factors": {
+    "whale": 0.0,
+    "smart": -0.548,
+    "news": 0.756,
+    "sentiment": -0.095,
+    "momentum": -0.749,
+    "liquidity": 0.0,
+    "lighter": -0.738,
+    "cextop": 0.142,
+    "funding": 0.062
+   },
+   "reasons": [
+    "Hyperliquid top traders lean short: 0 long / 21 short, net $-259.41M",
+    "second opinion: Lighter top traders 5 long / 16 short; exchange top traders 44% long (+0.7 pts vs their 2-week norm) [1 agree, 0 disagree with the Hyperliquid read]",
+    "coverage is running hot: 96 stories, 0 Reddit posts in 48h",
+    "trend is down (-10.7% 7d, -32.2% 30d)"
+   ],
+   "last": 1554.11,
+   "return": 0.0,
+   "peak": 0.0,
+   "trough": 0.0
+  }
+ ],
  "closed": [
   {
    "symbol": "ENA",
