@@ -16,10 +16,10 @@
  "cooldown_days": 2,
  "learning_rate": 0.15,
  "stats": {
-  "closed": 26,
-  "wins": 12,
+  "closed": 27,
+  "wins": 13,
   "losses": 14,
-  "sum_return": -4.149999999999999,
+  "sum_return": 0.8500000000000014,
   "best": 8.51,
   "worst": -10.99
  },
@@ -668,16 +668,30 @@
     "meme.weights.sentiment 0.10->0.10"
    ],
    "buy_threshold": null
+  },
+  {
+   "ts": 1796445362,
+   "symbol": "ETH",
+   "action": "SELL",
+   "category": "major",
+   "return": 5.0,
+   "why": "target",
+   "changes": [
+    "major.smart 0.54\u21920.62",
+    "major.news 0.11\u21920.10",
+    "major.momentum 1.42\u21921.54"
+   ],
+   "buy_threshold": 0.2
   }
  ],
  "by_category": {
   "major": {
    "weights": {
     "whale": 0.125,
-    "smart": 0.541,
-    "news": 0.111,
+    "smart": 0.623,
+    "news": 0.1,
     "sentiment": 0.346,
-    "momentum": 1.423,
+    "momentum": 1.535,
     "liquidity": 0.12,
     "funding": 0.453
    },
@@ -688,10 +702,10 @@
    "stop_pct": 4.0,
    "max_days": 7,
    "stats": {
-    "closed": 13,
-    "wins": 7,
+    "closed": 14,
+    "wins": 8,
     "losses": 6,
-    "sum_return": 12.790000000000001
+    "sum_return": 17.79
    }
   },
   "alt": {

@@ -1,40 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "ETH",
-   "id": "ethereum",
-   "name": "Ethereum",
-   "action": "SELL",
-   "category": "major",
-   "opened": 1796366900,
-   "entry": 1554.11,
-   "target": 1476.4044999999999,
-   "stop": 1616.2744,
-   "score": -0.344,
-   "confidence": 48,
-   "factors": {
-    "whale": 0.0,
-    "smart": -0.548,
-    "news": 0.756,
-    "sentiment": -0.095,
-    "momentum": -0.749,
-    "liquidity": 0.0,
-    "lighter": -0.738,
-    "cextop": 0.142,
-    "funding": 0.062
-   },
-   "reasons": [
-    "Hyperliquid top traders lean short: 0 long / 21 short, net $-259.41M",
-    "second opinion: Lighter top traders 5 long / 16 short; exchange top traders 44% long (+0.7 pts vs their 2-week norm) [1 agree, 0 disagree with the Hyperliquid read]",
-    "coverage is running hot: 96 stories, 0 Reddit posts in 48h",
-    "trend is down (-10.7% 7d, -32.2% 30d)"
-   ],
-   "last": 1495.39,
-   "return": 3.78,
-   "peak": 3.78,
-   "trough": 0.0
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "ENA",
@@ -1020,6 +985,44 @@
    "trough": 0.0,
    "seen_return": 7.87,
    "closed": 1796424839,
+   "why": "target",
+   "outcome": "win"
+  },
+  {
+   "symbol": "ETH",
+   "id": "ethereum",
+   "name": "Ethereum",
+   "action": "SELL",
+   "category": "major",
+   "opened": 1796366900,
+   "entry": 1554.11,
+   "target": 1476.4044999999999,
+   "stop": 1616.2744,
+   "score": -0.344,
+   "confidence": 48,
+   "factors": {
+    "whale": 0.0,
+    "smart": -0.548,
+    "news": 0.756,
+    "sentiment": -0.095,
+    "momentum": -0.749,
+    "liquidity": 0.0,
+    "lighter": -0.738,
+    "cextop": 0.142,
+    "funding": 0.062
+   },
+   "reasons": [
+    "Hyperliquid top traders lean short: 0 long / 21 short, net $-259.41M",
+    "second opinion: Lighter top traders 5 long / 16 short; exchange top traders 44% long (+0.7 pts vs their 2-week norm) [1 agree, 0 disagree with the Hyperliquid read]",
+    "coverage is running hot: 96 stories, 0 Reddit posts in 48h",
+    "trend is down (-10.7% 7d, -32.2% 30d)"
+   ],
+   "last": 1406.28,
+   "return": 5.0,
+   "peak": 9.51,
+   "trough": 0.0,
+   "seen_return": 9.51,
+   "closed": 1796445362,
    "why": "target",
    "outcome": "win"
   }
