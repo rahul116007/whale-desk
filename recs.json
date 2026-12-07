@@ -1,5 +1,42 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "BTC",
+   "id": "bitcoin",
+   "name": "Bitcoin",
+   "action": "SELL",
+   "category": "major",
+   "opened": 1796615005,
+   "entry": 46847,
+   "target": 44504.65,
+   "stop": 48720.880000000005,
+   "score": -0.572,
+   "confidence": 80,
+   "factors": {
+    "whale": 0.0,
+    "smart": -0.446,
+    "news": 0.504,
+    "sentiment": -0.579,
+    "momentum": -1,
+    "liquidity": 0.0,
+    "lighter": -0.365,
+    "vaults": -0.137,
+    "cextop": 0.175,
+    "funding": 0.166
+   },
+   "reasons": [
+    "Hyperliquid top traders lean short: 2 long / 25 short, net $-411.43M",
+    "second opinion: Lighter top traders 3 long / 21 short; Hyperliquid vaults 1 long / 2 short; exchange top traders 48% long (+0.9 pts vs their 2-week norm) [1 agree, 1 disagree with the Hyperliquid read]",
+    "coverage is running hot: 79 stories, 0 Reddit posts in 48h",
+    "crowd vote only 68% bullish",
+    "trend is down (-21.1% 7d, -37.8% 30d)"
+   ],
+   "last": 46847,
+   "return": 0.0,
+   "peak": 0.0,
+   "trough": 0.0
+  }
+ ],
  "closed": [
   {
    "symbol": "ENA",
