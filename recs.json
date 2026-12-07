@@ -31,7 +31,41 @@
     "crowd vote only 68% bullish",
     "trend is down (-21.1% 7d, -37.8% 30d)"
    ],
-   "last": 46847,
+   "last": 47836,
+   "return": -2.11,
+   "peak": 0.0,
+   "trough": -2.11
+  },
+  {
+   "symbol": "ETH",
+   "id": "ethereum",
+   "name": "Ethereum",
+   "action": "SELL",
+   "category": "major",
+   "opened": 1796658731,
+   "entry": 1478.6,
+   "target": 1404.6699999999998,
+   "stop": 1537.744,
+   "score": -0.403,
+   "confidence": 56,
+   "factors": {
+    "whale": 0.0,
+    "smart": -0.498,
+    "news": 0.519,
+    "sentiment": 0.267,
+    "momentum": -0.809,
+    "liquidity": 0.0,
+    "lighter": -0.895,
+    "cextop": 0.486,
+    "funding": 0.169
+   },
+   "reasons": [
+    "Hyperliquid top traders lean short: 1 long / 22 short, net $-231.45M",
+    "second opinion: Lighter top traders 2 long / 19 short; exchange top traders 45% long (+2.4 pts vs their 2-week norm) [1 agree, 1 disagree with the Hyperliquid read]",
+    "coverage is running hot: 80 stories, 0 Reddit posts in 48h",
+    "trend is down (-11.4% 7d, -35.3% 30d)"
+   ],
+   "last": 1478.6,
    "return": 0.0,
    "peak": 0.0,
    "trough": 0.0
