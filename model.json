@@ -731,6 +731,21 @@
     "major.funding 0.47\u21920.49"
    ],
    "buy_threshold": 0.2
+  },
+  {
+   "ts": 1797125741,
+   "symbol": "REVIEW",
+   "action": "TUNE",
+   "category": "*",
+   "return": 0.0,
+   "why": "weekly review",
+   "changes": [
+    "alt.stop_pct 9.4->11.8",
+    "major.weights.sentiment 0.31->0.22",
+    "alt.weights.sentiment 0.16->0.11",
+    "meme.weights.sentiment 0.10->0.10"
+   ],
+   "buy_threshold": null
   }
  ],
  "by_category": {
@@ -739,7 +754,7 @@
     "whale": 0.156,
     "smart": 0.509,
     "news": 0.222,
-    "sentiment": 0.309,
+    "sentiment": 0.216,
     "momentum": 1.702,
     "liquidity": 0.12,
     "funding": 0.493
@@ -762,7 +777,7 @@
     "whale": 0.376,
     "smart": 0.228,
     "news": 0.115,
-    "sentiment": 0.161,
+    "sentiment": 0.113,
     "momentum": 0.288,
     "liquidity": 0.294,
     "funding": 0.321
@@ -771,7 +786,7 @@
    "sell_threshold": -0.3,
    "whale_gate": 0.15,
    "target_pct": 8.0,
-   "stop_pct": 9.4,
+   "stop_pct": 11.8,
    "max_days": 7,
    "stats": {
     "closed": 13,
@@ -805,7 +820,7 @@
   }
  },
  "tuned": {
-  "review": 1796424841,
+  "review": 1797125741,
   "backtest": 1796707442
  }
 }
