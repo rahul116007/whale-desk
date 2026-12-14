@@ -746,16 +746,36 @@
     "meme.weights.sentiment 0.10->0.10"
    ],
    "buy_threshold": null
+  },
+  {
+   "ts": 1797230951,
+   "symbol": "BACKTEST",
+   "action": "TUNE",
+   "category": "*",
+   "return": 0.0,
+   "why": "backtest",
+   "changes": [
+    "major.weights.whale 0.16->0.20 (daily IC +0.15)",
+    "alt.weights.whale 0.38->0.47 (daily IC +0.15)",
+    "meme.weights.whale 0.34->0.42 (daily IC +0.15)",
+    "major.weights.news 0.22->0.28 (daily IC +0.13)",
+    "alt.weights.news 0.12->0.14 (daily IC +0.13)",
+    "meme.weights.news 0.20->0.25 (daily IC +0.13)",
+    "major.weights.momentum 1.70->1.36 (snapshot IC -0.08)",
+    "alt.weights.momentum 0.29->0.23 (snapshot IC -0.08)",
+    "meme.weights.momentum 1.25->1.00 (snapshot IC -0.08)"
+   ],
+   "buy_threshold": null
   }
  ],
  "by_category": {
   "major": {
    "weights": {
-    "whale": 0.156,
+    "whale": 0.195,
     "smart": 0.509,
-    "news": 0.222,
+    "news": 0.278,
     "sentiment": 0.216,
-    "momentum": 1.702,
+    "momentum": 1.362,
     "liquidity": 0.12,
     "funding": 0.493
    },
@@ -774,11 +794,11 @@
   },
   "alt": {
    "weights": {
-    "whale": 0.376,
+    "whale": 0.47,
     "smart": 0.228,
-    "news": 0.115,
+    "news": 0.144,
     "sentiment": 0.113,
-    "momentum": 0.288,
+    "momentum": 0.23,
     "liquidity": 0.294,
     "funding": 0.321
    },
@@ -797,11 +817,11 @@
   },
   "meme": {
    "weights": {
-    "whale": 0.335,
+    "whale": 0.419,
     "smart": 0.328,
-    "news": 0.2,
+    "news": 0.25,
     "sentiment": 0.1,
-    "momentum": 1.25,
+    "momentum": 1.0,
     "liquidity": 0.72,
     "funding": 0.432
    },
@@ -821,6 +841,6 @@
  },
  "tuned": {
   "review": 1797125741,
-  "backtest": 1796707442
+  "backtest": 1797230951
  }
 }
