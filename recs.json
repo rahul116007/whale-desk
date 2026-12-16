@@ -31,9 +31,9 @@
     "crowd vote 100% bullish",
     "trend is down (-4.0% 7d, -21.4% 30d)"
    ],
-   "last": 86.04,
-   "return": 0.0,
-   "peak": 0.0,
+   "last": 85.83,
+   "return": 0.24,
+   "peak": 0.24,
    "trough": 0.0
   },
   {
@@ -65,7 +65,43 @@
     "trend is up (+16.7% 7d, -24.7% 30d)",
     "second opinion: Lighter top traders 2 long / 13 short; exchange top traders 51% long (+0.7 pts vs their 2-week norm); funding -14% a year, shorts are paying"
    ],
-   "last": 2.16,
+   "last": 2.2,
+   "return": 1.85,
+   "peak": 1.85,
+   "trough": 0.0
+  },
+  {
+   "symbol": "BTC",
+   "id": "bitcoin",
+   "name": "Bitcoin",
+   "action": "SELL",
+   "category": "major",
+   "opened": 1797425191,
+   "entry": 44329,
+   "target": 42112.549999999996,
+   "stop": 46102.16,
+   "score": -0.346,
+   "confidence": 48,
+   "factors": {
+    "whale": 0.0,
+    "smart": -0.419,
+    "news": 0.815,
+    "sentiment": -1,
+    "momentum": -0.699,
+    "liquidity": 0.0,
+    "lighter": -0.421,
+    "vaults": -0.264,
+    "cextop": -0.001,
+    "funding": 0.113
+   },
+   "reasons": [
+    "Hyperliquid top traders lean short: 3 long / 21 short, net $-275.75M",
+    "second opinion: Lighter top traders 3 long / 20 short; Hyperliquid vaults 1 long / 2 short; exchange top traders 48% long (-0.0 pts vs their 2-week norm) [2 agree, 0 disagree with the Hyperliquid read]",
+    "coverage is running hot: 100 stories, 0 Reddit posts in 48h",
+    "crowd vote only 52% bullish",
+    "trend is down (-9.5% 7d, -31.9% 30d)"
+   ],
+   "last": 44329,
    "return": 0.0,
    "peak": 0.0,
    "trough": 0.0
