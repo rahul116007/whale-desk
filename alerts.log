@@ -462,3 +462,12 @@
 2026-12-08 16:53:16Z  SELL          Abraxas (Arkham attrib.) 20,000,000 USAT ~$20.00M via TransparentUpgradeableProxy  https://etherscan.io/tx/0xc12dd91c5e71161e72ad0a3dbd1a5ecb2bb39dbed458d2428af759fb278847b9
 2026-12-13 16:15:09Z  BIG TRANSFER  vitalik.eth transfer in 88,888,888,888,888,895,660,410,682,736,640 MONKEY ~$179.64M from 0xccd1…45a7  https://etherscan.io/tx/0x456e3975887fbe356e3df3f0b69cf4bc5a2205664a4676cda44f824f018bf43d
 2026-12-14 06:32:31Z  BIG TRANSFER  Jump Trading transfer in 269,726.60 LIT ~$566.4k from Bybit  https://etherscan.io/tx/0x54d61789d9082993c9bdccca8aa577f6b1729baec87ed9bfff98753a04df310a
+2026-12-16 00:39:53Z  NEW POSITION  Justin Sun bought 104,597.53 USDD (~$104.5k) https://dexscreener.com/ethereum/0x2bc477c7c00511ec8a2ea667dd8210af9ff15e1d
+2026-12-16 00:39:53Z  BUY           Justin Sun 104,597.53 USDD ~$104.5k via Uniswap V3 Positions NFT-V1  https://etherscan.io/tx/0xc7a9dd0a6291ae1feb6b15e59011a83237c8ee5e39ef6305e9126ca66d285f4c
+2026-12-16 00:39:53Z  THIN POOL     USDD liquidity only $145.18: that buy is most of the move
+2026-12-16 00:39:53Z  NEW POSITION  Justin Sun bought 281,155,690,383 BTT (~$109.5k) https://dexscreener.com/ethereum/0x2d0ba902badaa82592f0e1c04c71d66cea21d921
+2026-12-16 00:39:53Z  BUY           Justin Sun 281,155,690,383 BTT ~$109.5k via external  https://etherscan.io/tx/0x7d82b13e49a0c64bc57206cdc5c40667f1c07579cb319357b412095d03660666
+2026-12-16 00:39:53Z  THIN POOL     BTT liquidity only $86.12: that buy is most of the move
+2026-12-16 00:39:53Z  NEW POSITION  7 Siblings bought 63,554.95 AAAVE (~$5.44M) 
+2026-12-16 00:39:53Z  BUY           7 Siblings 63,554.95 AAAVE ~$5.44M via external  https://etherscan.io/tx/0xdd6810641ca5af8b98d94ef74dc4995b5f8fd20e5c573d345d555604c13f03b0
+2026-12-16 00:39:53Z  SELL          7 Siblings 63,554.95 AAVE ~$5.47M via external  https://etherscan.io/tx/0xdd6810641ca5af8b98d94ef74dc4995b5f8fd20e5c573d345d555604c13f03b0

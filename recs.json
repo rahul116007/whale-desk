@@ -1,5 +1,76 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "AAVE",
+   "id": "aave",
+   "name": "Aave",
+   "action": "SELL",
+   "category": "alt",
+   "opened": 1797382295,
+   "entry": 86.04,
+   "target": 79.1568,
+   "stop": 96.19272000000002,
+   "score": -0.13,
+   "confidence": 18,
+   "factors": {
+    "whale": -1,
+    "smart": -0.55,
+    "news": 1,
+    "sentiment": 1,
+    "momentum": -0.373,
+    "liquidity": 0.5,
+    "lighter": 0.462,
+    "cextop": -0.019,
+    "funding": 0.134
+   },
+   "reasons": [
+    "tracked whales distributing $5.47M over 7d: $5.47M DEX sells (7 Siblings)",
+    "Hyperliquid top traders lean short: 0 long / 5 short, net $-1.49M",
+    "second opinion: Lighter top traders 7 long / 2 short; exchange top traders 49% long (-0.1 pts vs their 2-week norm) [0 agree, 1 disagree with the Hyperliquid read]",
+    "coverage is running hot: 43 stories, 0 Reddit posts in 48h",
+    "crowd vote 100% bullish",
+    "trend is down (-4.0% 7d, -21.4% 30d)"
+   ],
+   "last": 86.04,
+   "return": 0.0,
+   "peak": 0.0,
+   "trough": 0.0
+  },
+  {
+   "symbol": "LIT",
+   "id": "lighter",
+   "name": "Lighter",
+   "action": "BUY",
+   "category": "alt",
+   "opened": 1797382295,
+   "entry": 2.16,
+   "target": 2.3328,
+   "stop": 1.9051200000000001,
+   "score": 0.369,
+   "confidence": 51,
+   "factors": {
+    "whale": 0.356,
+    "smart": -0.072,
+    "news": 1,
+    "sentiment": 0.296,
+    "momentum": 0.422,
+    "liquidity": 0.119,
+    "lighter": -0.268,
+    "cextop": 0.147,
+    "funding": 0.634
+   },
+   "reasons": [
+    "tracked whales accumulating $96.3k over 7d",
+    "coverage is running hot: 20 stories, 0 Reddit posts in 48h",
+    "trend is up (+16.7% 7d, -24.7% 30d)",
+    "second opinion: Lighter top traders 2 long / 13 short; exchange top traders 51% long (+0.7 pts vs their 2-week norm); funding -14% a year, shorts are paying"
+   ],
+   "last": 2.16,
+   "return": 0.0,
+   "peak": 0.0,
+   "trough": 0.0
+  }
+ ],
  "closed": [
   {
    "symbol": "ENA",
