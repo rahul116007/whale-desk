@@ -31,44 +31,10 @@
     "crowd vote 100% bullish",
     "trend is down (-4.0% 7d, -21.4% 30d)"
    ],
-   "last": 84.9,
-   "return": 1.32,
-   "peak": 1.32,
-   "trough": 0.0
-  },
-  {
-   "symbol": "LIT",
-   "id": "lighter",
-   "name": "Lighter",
-   "action": "BUY",
-   "category": "alt",
-   "opened": 1797382295,
-   "entry": 2.16,
-   "target": 2.3328,
-   "stop": 1.9051200000000001,
-   "score": 0.369,
-   "confidence": 51,
-   "factors": {
-    "whale": 0.356,
-    "smart": -0.072,
-    "news": 1,
-    "sentiment": 0.296,
-    "momentum": 0.422,
-    "liquidity": 0.119,
-    "lighter": -0.268,
-    "cextop": 0.147,
-    "funding": 0.634
-   },
-   "reasons": [
-    "tracked whales accumulating $96.3k over 7d",
-    "coverage is running hot: 20 stories, 0 Reddit posts in 48h",
-    "trend is up (+16.7% 7d, -24.7% 30d)",
-    "second opinion: Lighter top traders 2 long / 13 short; exchange top traders 51% long (+0.7 pts vs their 2-week norm); funding -14% a year, shorts are paying"
-   ],
-   "last": 2.25,
-   "return": 4.17,
-   "peak": 4.17,
-   "trough": 0.0
+   "last": 89.91,
+   "return": -4.5,
+   "peak": 3.3,
+   "trough": -4.5
   },
   {
    "symbol": "BTC",
@@ -101,10 +67,10 @@
     "crowd vote only 52% bullish",
     "trend is down (-9.5% 7d, -31.9% 30d)"
    ],
-   "last": 43975,
-   "return": 0.8,
+   "last": 44747,
+   "return": -0.94,
    "peak": 0.8,
-   "trough": 0.0
+   "trough": -0.94
   }
  ],
  "closed": [
@@ -1212,6 +1178,44 @@
    "closed": 1796836647,
    "why": "stop",
    "outcome": "loss"
+  },
+  {
+   "symbol": "LIT",
+   "id": "lighter",
+   "name": "Lighter",
+   "action": "BUY",
+   "category": "alt",
+   "opened": 1797382295,
+   "entry": 2.16,
+   "target": 2.3328,
+   "stop": 1.9051200000000001,
+   "score": 0.369,
+   "confidence": 51,
+   "factors": {
+    "whale": 0.356,
+    "smart": -0.072,
+    "news": 1,
+    "sentiment": 0.296,
+    "momentum": 0.422,
+    "liquidity": 0.119,
+    "lighter": -0.268,
+    "cextop": 0.147,
+    "funding": 0.634
+   },
+   "reasons": [
+    "tracked whales accumulating $96.3k over 7d",
+    "coverage is running hot: 20 stories, 0 Reddit posts in 48h",
+    "trend is up (+16.7% 7d, -24.7% 30d)",
+    "second opinion: Lighter top traders 2 long / 13 short; exchange top traders 51% long (+0.7 pts vs their 2-week norm); funding -14% a year, shorts are paying"
+   ],
+   "last": 2.4,
+   "return": 8.0,
+   "peak": 11.11,
+   "trough": -3.7,
+   "seen_return": 11.11,
+   "closed": 1797475358,
+   "why": "target",
+   "outcome": "win"
   }
  ]
 }
