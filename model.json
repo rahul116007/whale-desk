@@ -16,10 +16,10 @@
  "cooldown_days": 2,
  "learning_rate": 0.15,
  "stats": {
-  "closed": 30,
+  "closed": 32,
   "wins": 14,
-  "losses": 16,
-  "sum_return": 0.8500000000000014,
+  "losses": 18,
+  "sum_return": -7.149999999999999,
   "best": 8.51,
   "worst": -10.99
  },
@@ -782,30 +782,60 @@
     "alt.funding 0.32\u21920.42"
    ],
    "buy_threshold": 0.33
+  },
+  {
+   "ts": 1797526582,
+   "symbol": "BTC",
+   "action": "SELL",
+   "category": "major",
+   "return": -4.0,
+   "why": "stop",
+   "changes": [
+    "major.smart 0.51\u21920.46",
+    "major.news 0.28\u21920.38",
+    "major.sentiment 0.22\u21920.10",
+    "major.momentum 1.36\u21921.28"
+   ],
+   "buy_threshold": 0.24
+  },
+  {
+   "ts": 1797526582,
+   "symbol": "ETH",
+   "action": "SELL",
+   "category": "major",
+   "return": -4.0,
+   "why": "stop",
+   "changes": [
+    "major.smart 0.46\u21920.39",
+    "major.news 0.38\u21920.30",
+    "major.sentiment 0.10\u21920.12",
+    "major.momentum 1.28\u21921.24"
+   ],
+   "buy_threshold": 0.28
   }
  ],
  "by_category": {
   "major": {
    "weights": {
     "whale": 0.195,
-    "smart": 0.509,
-    "news": 0.278,
-    "sentiment": 0.216,
-    "momentum": 1.362,
+    "smart": 0.393,
+    "news": 0.296,
+    "sentiment": 0.12,
+    "momentum": 1.235,
     "liquidity": 0.12,
     "funding": 0.493
    },
-   "buy_threshold": 0.2,
+   "buy_threshold": 0.28,
    "sell_threshold": -0.28,
    "whale_gate": 0.15,
    "target_pct": 5.0,
    "stop_pct": 4.0,
    "max_days": 7,
    "stats": {
-    "closed": 16,
+    "closed": 18,
     "wins": 8,
-    "losses": 8,
-    "sum_return": 9.79
+    "losses": 10,
+    "sum_return": 1.7899999999999991
    }
   },
   "alt": {
