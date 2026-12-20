@@ -16,12 +16,12 @@
  "cooldown_days": 2,
  "learning_rate": 0.15,
  "stats": {
-  "closed": 32,
+  "closed": 33,
   "wins": 14,
-  "losses": 18,
-  "sum_return": -7.149999999999999,
+  "losses": 19,
+  "sum_return": -18.95,
   "best": 8.51,
-  "worst": -10.99
+  "worst": -11.8
  },
  "log": [
   {
@@ -812,6 +812,37 @@
     "major.momentum 1.28\u21921.24"
    ],
    "buy_threshold": 0.28
+  },
+  {
+   "ts": 1797733076,
+   "symbol": "AAVE",
+   "action": "SELL",
+   "category": "alt",
+   "return": -11.8,
+   "why": "stop",
+   "changes": [
+    "alt.whale 0.52\u21920.30",
+    "alt.smart 0.23\u21920.11",
+    "alt.news 0.29\u21920.52",
+    "alt.sentiment 0.16\u21920.38",
+    "alt.momentum 0.29\u21920.21",
+    "alt.liquidity 0.29\u21920.40"
+   ],
+   "buy_threshold": 0.33
+  },
+  {
+   "ts": 1797733078,
+   "symbol": "REVIEW",
+   "action": "TUNE",
+   "category": "*",
+   "return": 0.0,
+   "why": "weekly review",
+   "changes": [
+    "major.weights.sentiment 0.12->0.10",
+    "alt.weights.sentiment 0.38->0.27",
+    "meme.weights.sentiment 0.10->0.10"
+   ],
+   "buy_threshold": null
   }
  ],
  "by_category": {
@@ -820,7 +851,7 @@
     "whale": 0.195,
     "smart": 0.393,
     "news": 0.296,
-    "sentiment": 0.12,
+    "sentiment": 0.1,
     "momentum": 1.235,
     "liquidity": 0.12,
     "funding": 0.493
@@ -840,12 +871,12 @@
   },
   "alt": {
    "weights": {
-    "whale": 0.523,
-    "smart": 0.228,
-    "news": 0.294,
-    "sentiment": 0.157,
-    "momentum": 0.293,
-    "liquidity": 0.294,
+    "whale": 0.302,
+    "smart": 0.106,
+    "news": 0.515,
+    "sentiment": 0.265,
+    "momentum": 0.21,
+    "liquidity": 0.405,
     "funding": 0.416
    },
    "buy_threshold": 0.33,
@@ -855,10 +886,10 @@
    "stop_pct": 11.8,
    "max_days": 7,
    "stats": {
-    "closed": 14,
+    "closed": 15,
     "wins": 6,
-    "losses": 8,
-    "sum_return": -8.940000000000001
+    "losses": 9,
+    "sum_return": -20.740000000000002
    }
   },
   "meme": {
@@ -886,7 +917,7 @@
   }
  },
  "tuned": {
-  "review": 1797125741,
+  "review": 1797733078,
   "backtest": 1797230951
  }
 }
