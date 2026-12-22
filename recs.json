@@ -30,10 +30,46 @@
     "trend is up (+29.5% 7d, -3.6% 30d)",
     "second opinion: Lighter top traders 4 long / 12 short; exchange top traders 50% long (+0.2 pts vs their 2-week norm) [1 agree, 0 disagree with the Hyperliquid read]"
    ],
-   "last": 2.39,
-   "return": -8.43,
+   "last": 2.35,
+   "return": -9.96,
    "peak": 2.3,
-   "trough": -8.43
+   "trough": -10.34
+  },
+  {
+   "symbol": "AAVE",
+   "id": "aave",
+   "name": "Aave",
+   "action": "SELL",
+   "category": "alt",
+   "opened": 1797912799,
+   "entry": 93.18,
+   "target": 85.72560000000001,
+   "stop": 104.17524000000002,
+   "score": 0.369,
+   "confidence": 51,
+   "factors": {
+    "whale": -1,
+    "smart": 0.0,
+    "news": 1,
+    "sentiment": 1,
+    "momentum": 0.361,
+    "liquidity": 0.5,
+    "lighter": 0.551,
+    "cextop": 0.086,
+    "funding": 0.203
+   },
+   "reasons": [
+    "tracked whales distributing $5.47M over 7d: $5.47M DEX sells (7 Siblings)",
+    "Hyperliquid read ignored: only 1 top trader in this coin, with $851.4k (needs 3+ traders and $1.00M)",
+    "coverage is running hot: 32 stories, 0 Reddit posts in 48h",
+    "crowd vote 100% bullish",
+    "trend is up (+9.7% 7d, -2.7% 30d)",
+    "second opinion: Lighter top traders 8 long / 0 short; exchange top traders 49% long (+0.4 pts vs their 2-week norm)"
+   ],
+   "last": 93.18,
+   "return": 0.0,
+   "peak": 0.0,
+   "trough": 0.0
   }
  ],
  "closed": [
