@@ -16,10 +16,10 @@
  "cooldown_days": 2,
  "learning_rate": 0.15,
  "stats": {
-  "closed": 33,
+  "closed": 34,
   "wins": 14,
-  "losses": 19,
-  "sum_return": -18.95,
+  "losses": 20,
+  "sum_return": -30.75,
   "best": 8.51,
   "worst": -11.8
  },
@@ -863,6 +863,22 @@
     "meme.weights.news 0.25->0.31 (daily IC +0.10)"
    ],
    "buy_threshold": null
+  },
+  {
+   "ts": 1797941174,
+   "symbol": "LIT",
+   "action": "BUY",
+   "category": "alt",
+   "return": -11.8,
+   "why": "stop",
+   "changes": [
+    "alt.whale 0.38\u21920.31",
+    "alt.smart 0.11\u21920.10",
+    "alt.news 0.64\u21920.53",
+    "alt.sentiment 0.27\u21920.10",
+    "alt.momentum 0.26\u21920.10"
+   ],
+   "buy_threshold": 0.33
   }
  ],
  "by_category": {
@@ -891,11 +907,11 @@
   },
   "alt": {
    "weights": {
-    "whale": 0.378,
-    "smart": 0.106,
-    "news": 0.644,
-    "sentiment": 0.265,
-    "momentum": 0.263,
+    "whale": 0.309,
+    "smart": 0.1,
+    "news": 0.533,
+    "sentiment": 0.1,
+    "momentum": 0.1,
     "liquidity": 0.405,
     "funding": 0.416
    },
@@ -906,10 +922,10 @@
    "stop_pct": 11.8,
    "max_days": 7,
    "stats": {
-    "closed": 15,
+    "closed": 16,
     "wins": 6,
-    "losses": 9,
-    "sum_return": -20.740000000000002
+    "losses": 10,
+    "sum_return": -32.540000000000006
    }
   },
   "meme": {

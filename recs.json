@@ -1,41 +1,6 @@
 {
  "open": [
   {
-   "symbol": "LIT",
-   "id": "lighter",
-   "name": "Lighter",
-   "action": "BUY",
-   "category": "alt",
-   "opened": 1797733076,
-   "entry": 2.61,
-   "target": 2.8188,
-   "stop": 2.3020199999999997,
-   "score": 0.349,
-   "confidence": 48,
-   "factors": {
-    "whale": 0.311,
-    "smart": 0.184,
-    "news": 0.5,
-    "sentiment": 1,
-    "momentum": 1,
-    "liquidity": -0.11,
-    "lighter": 0.175,
-    "cextop": 0.037,
-    "funding": 0.001
-   },
-   "reasons": [
-    "tracked whales accumulating $101.5k over 7d",
-    "coverage is running hot: 14 stories, 0 Reddit posts in 48h",
-    "crowd vote 100% bullish",
-    "trend is up (+29.5% 7d, -3.6% 30d)",
-    "second opinion: Lighter top traders 4 long / 12 short; exchange top traders 50% long (+0.2 pts vs their 2-week norm) [1 agree, 0 disagree with the Hyperliquid read]"
-   ],
-   "last": 2.35,
-   "return": -9.96,
-   "peak": 2.3,
-   "trough": -10.34
-  },
-  {
    "symbol": "AAVE",
    "id": "aave",
    "name": "Aave",
@@ -66,9 +31,9 @@
     "trend is up (+9.7% 7d, -2.7% 30d)",
     "second opinion: Lighter top traders 8 long / 0 short; exchange top traders 49% long (+0.4 pts vs their 2-week norm)"
    ],
-   "last": 93.18,
-   "return": 0.0,
-   "peak": 0.0,
+   "last": 91.81,
+   "return": 1.47,
+   "peak": 1.47,
    "trough": 0.0
   }
  ],
@@ -1334,6 +1299,46 @@
    "seen_return": -11.79,
    "slip": 0.0,
    "closed": 1797733076,
+   "why": "stop",
+   "outcome": "loss"
+  },
+  {
+   "symbol": "LIT",
+   "id": "lighter",
+   "name": "Lighter",
+   "action": "BUY",
+   "category": "alt",
+   "opened": 1797733076,
+   "entry": 2.61,
+   "target": 2.8188,
+   "stop": 2.3020199999999997,
+   "score": 0.349,
+   "confidence": 48,
+   "factors": {
+    "whale": 0.311,
+    "smart": 0.184,
+    "news": 0.5,
+    "sentiment": 1,
+    "momentum": 1,
+    "liquidity": -0.11,
+    "lighter": 0.175,
+    "cextop": 0.037,
+    "funding": 0.001
+   },
+   "reasons": [
+    "tracked whales accumulating $101.5k over 7d",
+    "coverage is running hot: 14 stories, 0 Reddit posts in 48h",
+    "crowd vote 100% bullish",
+    "trend is up (+29.5% 7d, -3.6% 30d)",
+    "second opinion: Lighter top traders 4 long / 12 short; exchange top traders 50% long (+0.2 pts vs their 2-week norm) [1 agree, 0 disagree with the Hyperliquid read]"
+   ],
+   "last": 2.29,
+   "return": -11.8,
+   "peak": 2.3,
+   "trough": -13.41,
+   "seen_return": -12.26,
+   "slip": -0.46,
+   "closed": 1797941174,
    "why": "stop",
    "outcome": "loss"
   }
