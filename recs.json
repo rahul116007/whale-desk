@@ -1,42 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "AAVE",
-   "id": "aave",
-   "name": "Aave",
-   "action": "SELL",
-   "category": "alt",
-   "opened": 1797912799,
-   "entry": 93.18,
-   "target": 85.72560000000001,
-   "stop": 104.17524000000002,
-   "score": 0.369,
-   "confidence": 51,
-   "factors": {
-    "whale": -1,
-    "smart": 0.0,
-    "news": 1,
-    "sentiment": 1,
-    "momentum": 0.361,
-    "liquidity": 0.5,
-    "lighter": 0.551,
-    "cextop": 0.086,
-    "funding": 0.203
-   },
-   "reasons": [
-    "tracked whales distributing $5.47M over 7d: $5.47M DEX sells (7 Siblings)",
-    "Hyperliquid read ignored: only 1 top trader in this coin, with $851.4k (needs 3+ traders and $1.00M)",
-    "coverage is running hot: 32 stories, 0 Reddit posts in 48h",
-    "crowd vote 100% bullish",
-    "trend is up (+9.7% 7d, -2.7% 30d)",
-    "second opinion: Lighter top traders 8 long / 0 short; exchange top traders 49% long (+0.4 pts vs their 2-week norm)"
-   ],
-   "last": 92.57,
-   "return": 0.65,
-   "peak": 4.94,
-   "trough": -6.85
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "ENA",
@@ -1340,6 +1303,45 @@
    "slip": -0.46,
    "closed": 1797941174,
    "why": "stop",
+   "outcome": "loss"
+  },
+  {
+   "symbol": "AAVE",
+   "id": "aave",
+   "name": "Aave",
+   "action": "SELL",
+   "category": "alt",
+   "opened": 1797912799,
+   "entry": 93.18,
+   "target": 85.72560000000001,
+   "stop": 104.17524000000002,
+   "score": 0.369,
+   "confidence": 51,
+   "factors": {
+    "whale": -1,
+    "smart": 0.0,
+    "news": 1,
+    "sentiment": 1,
+    "momentum": 0.361,
+    "liquidity": 0.5,
+    "lighter": 0.551,
+    "cextop": 0.086,
+    "funding": 0.203
+   },
+   "reasons": [
+    "tracked whales distributing $5.47M over 7d: $5.47M DEX sells (7 Siblings)",
+    "Hyperliquid read ignored: only 1 top trader in this coin, with $851.4k (needs 3+ traders and $1.00M)",
+    "coverage is running hot: 32 stories, 0 Reddit posts in 48h",
+    "crowd vote 100% bullish",
+    "trend is up (+9.7% 7d, -2.7% 30d)",
+    "second opinion: Lighter top traders 8 long / 0 short; exchange top traders 49% long (+0.4 pts vs their 2-week norm)"
+   ],
+   "last": 98.63,
+   "return": -5.85,
+   "peak": 4.94,
+   "trough": -6.85,
+   "closed": 1798517692,
+   "why": "time",
    "outcome": "loss"
   }
  ]

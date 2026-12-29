@@ -16,10 +16,10 @@
  "cooldown_days": 2,
  "learning_rate": 0.15,
  "stats": {
-  "closed": 34,
+  "closed": 35,
   "wins": 14,
-  "losses": 20,
-  "sum_return": -30.75,
+  "losses": 21,
+  "sum_return": -36.6,
   "best": 8.51,
   "worst": -11.8
  },
@@ -914,6 +914,23 @@
     "meme.weights.smart 0.33->0.26 (snapshot IC -0.05)"
    ],
    "buy_threshold": null
+  },
+  {
+   "ts": 1798517692,
+   "symbol": "AAVE",
+   "action": "SELL",
+   "category": "alt",
+   "return": -5.85,
+   "why": "time",
+   "changes": [
+    "alt.whale 0.39\u21920.28",
+    "alt.news 0.53\u21920.64",
+    "alt.sentiment 0.10\u21920.21",
+    "alt.momentum 0.12\u21920.16",
+    "alt.liquidity 0.41\u21920.46",
+    "alt.funding 0.42\u21920.44"
+   ],
+   "buy_threshold": 0.37
   }
  ],
  "by_category": {
@@ -942,25 +959,25 @@
   },
   "alt": {
    "weights": {
-    "whale": 0.386,
+    "whale": 0.276,
     "smart": 0.1,
-    "news": 0.533,
-    "sentiment": 0.1,
-    "momentum": 0.125,
-    "liquidity": 0.405,
-    "funding": 0.416
+    "news": 0.643,
+    "sentiment": 0.21,
+    "momentum": 0.165,
+    "liquidity": 0.46,
+    "funding": 0.438
    },
-   "buy_threshold": 0.33,
+   "buy_threshold": 0.37,
    "sell_threshold": -0.3,
    "whale_gate": 0.15,
    "target_pct": 8.0,
    "stop_pct": 14.8,
    "max_days": 7,
    "stats": {
-    "closed": 16,
+    "closed": 17,
     "wins": 6,
-    "losses": 10,
-    "sum_return": -32.540000000000006
+    "losses": 11,
+    "sum_return": -38.39000000000001
    }
   },
   "meme": {
