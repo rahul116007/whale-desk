@@ -1,5 +1,72 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "AAVE",
+   "id": "aave",
+   "name": "Aave",
+   "action": "BUY",
+   "category": "alt",
+   "opened": 1798701386,
+   "entry": 97.74,
+   "target": 105.5592,
+   "stop": 83.27448,
+   "score": 0.44,
+   "confidence": 61,
+   "factors": {
+    "whale": 0.0,
+    "smart": 0.55,
+    "news": 1,
+    "sentiment": 0.111,
+    "momentum": 0.29,
+    "liquidity": 0.5,
+    "lighter": 0.911,
+    "cextop": -0.041,
+    "funding": 0.022
+   },
+   "reasons": [
+    "Hyperliquid top traders: 3 long / 0 short, net $2.95M, 48h flow $0",
+    "second opinion: Lighter top traders 8 long / 0 short; exchange top traders 49% long (-0.2 pts vs their 2-week norm) [1 agree, 0 disagree with the Hyperliquid read]",
+    "coverage is running hot: 30 stories, 0 Reddit posts in 48h"
+   ],
+   "last": 97.74,
+   "return": 0.0,
+   "peak": 0.0,
+   "trough": 0.0
+  },
+  {
+   "symbol": "LIT",
+   "id": "lighter",
+   "name": "Lighter",
+   "action": "BUY",
+   "category": "alt",
+   "opened": 1798701386,
+   "entry": 2.5,
+   "target": 2.7,
+   "stop": 2.13,
+   "score": 0.377,
+   "confidence": 52,
+   "factors": {
+    "whale": 0.0,
+    "smart": 0.183,
+    "news": 1,
+    "sentiment": 1,
+    "momentum": 0.257,
+    "liquidity": -0.11,
+    "lighter": -0.519,
+    "cextop": -0.097,
+    "funding": 0.001
+   },
+   "reasons": [
+    "coverage is running hot: 20 stories, 0 Reddit posts in 48h",
+    "crowd vote 100% bullish",
+    "second opinion: Lighter top traders 7 long / 9 short; exchange top traders 50% long (-0.5 pts vs their 2-week norm) [0 agree, 1 disagree with the Hyperliquid read]"
+   ],
+   "last": 2.5,
+   "return": 0.0,
+   "peak": 0.0,
+   "trough": 0.0
+  }
+ ],
  "closed": [
   {
    "symbol": "ENA",
