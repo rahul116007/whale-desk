@@ -1,5 +1,5 @@
 {
- "ts": 1798303902,
+ "ts": 1798877719,
  "health": [
   "OK last refresh 0.0h ago",
   "OK Hyperliquid top-trader data read 0.0h ago",
@@ -8,25 +8,26 @@
   "OK second opinion 'cextop' read 0.0h ago, 18 coins",
   "OK second opinion 'funding' read 0.0h ago, 18 coins",
   "NOTE no BUY calls on the board: thresholds may have drifted too high",
-  "NOTE 6 of 34 closed calls were opened before 5 Oct on a frozen Hyperliquid feed: listed below, left out of tuning"
+  "NOTE 6 of 35 closed calls were opened before 5 Oct on a frozen Hyperliquid feed: listed below, left out of tuning"
  ],
  "categories": {
   "alt": {
-   "n": 16,
-   "n_live_feed": 12,
-   "hit_rate": 37.5,
-   "avg_return": -2.03,
+   "n": 17,
+   "n_live_feed": 13,
+   "hit_rate": 35.3,
+   "avg_return": -2.26,
    "median_return": -6.0,
    "exits": {
     "stop": 10,
-    "target": 6
+    "target": 6,
+    "time": 1
    },
-   "avg_peak": 4.69,
-   "avg_trough": -7.72,
+   "avg_peak": 4.7,
+   "avg_trough": -7.67,
    "target_pct": 8.0,
-   "stop_pct": 11.8,
+   "stop_pct": 14.8,
    "max_days": 7,
-   "buy_threshold": 0.33
+   "buy_threshold": 0.37
   },
   "major": {
    "n": 18,
@@ -49,9 +50,9 @@
  },
  "gates": {
   "smart": {
-   "n": 10,
-   "hit_rate": 30.0,
-   "avg_return": -2.73
+   "n": 11,
+   "hit_rate": 27.3,
+   "avg_return": -3.01
   },
   "whale": {
    "n": 24,
@@ -62,78 +63,78 @@
  "factors": {
   "whale": {
    "wins": -0.13,
-   "losses": -0.11,
-   "edge": -0.02
+   "losses": -0.16,
+   "edge": 0.04
   },
   "smart": {
    "wins": -0.46,
-   "losses": -0.42,
-   "edge": -0.04
+   "losses": -0.39,
+   "edge": -0.07
   },
   "news": {
    "wins": 0.45,
-   "losses": 0.34,
-   "edge": 0.11
+   "losses": 0.38,
+   "edge": 0.07
   },
   "sentiment": {
    "wins": -0.61,
-   "losses": -0.25,
-   "edge": -0.36
+   "losses": -0.18,
+   "edge": -0.44
   },
   "momentum": {
    "wins": -0.51,
-   "losses": -0.58,
-   "edge": 0.08
+   "losses": -0.53,
+   "edge": 0.02
   },
   "liquidity": {
    "wins": 0.1,
-   "losses": 0.07,
-   "edge": 0.03
+   "losses": 0.1,
+   "edge": -0.0
   },
   "lighter": {
    "wins": -0.24,
-   "losses": -0.15,
-   "edge": -0.1
+   "losses": -0.1,
+   "edge": -0.14
   },
   "vaults": {
    "wins": -0.01,
-   "losses": -0.15,
-   "edge": 0.14
+   "losses": -0.14,
+   "edge": 0.13
   },
   "cextop": {
    "wins": -0.01,
    "losses": -0.01,
-   "edge": 0.01
+   "edge": -0.0
   },
   "funding": {
    "wins": 0.2,
-   "losses": 0.12,
-   "edge": 0.08
+   "losses": 0.13,
+   "edge": 0.07
   }
  },
  "suggestions": [
   {
    "cat": "alt",
-   "param": "stop_pct",
-   "from": 11.8,
-   "to": 14.8,
-   "why": "7/12 stopped out although avg peak was +4.8%"
+   "param": "whale_gate",
+   "from": 0.15,
+   "to": 0.2,
+   "why": "hit rate 38.5%, avg -1.5%: require stronger whale / top-trader entry"
   },
   {
    "cat": "*",
    "param": "weights.sentiment",
    "from": null,
    "to": "x0.7",
-   "why": "sentiment averaged -0.25 in losses vs -0.61 in wins: it is a contrary signal here"
+   "why": "sentiment averaged -0.18 in losses vs -0.61 in wins: it is a contrary signal here"
   }
  ],
- "open": 1,
- "closed": 34,
- "closed_live_feed": 28,
+ "open": 2,
+ "closed": 35,
+ "closed_live_feed": 29,
  "applied": [
-  "alt.stop_pct 11.8->14.8",
+  "alt.whale_gate 0.15->0.2",
   "major.weights.sentiment 0.10->0.10",
-  "alt.weights.sentiment 0.10->0.10",
+  "alt.weights.sentiment 0.21->0.15",
   "meme.weights.sentiment 0.10->0.10"
  ]
 }
